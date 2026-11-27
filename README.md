@@ -1,66 +1,61 @@
-# Aptivio — GATE Aptitude Learning Dashboard
+# Aptivio
 
-**A focused classroom experience for topic-based lessons, daily practice, and teacher-led video learning.**
+### A more focused way to prepare for GATE aptitude.
 
-Aptivio is a responsive front-end prototype for organizing GATE aptitude preparation. Students can explore lessons by topic and follow a 60-day practice path. Teachers can add lesson videos to demonstrate the classroom workflow.
+Aptivio is a learning dashboard concept that brings subject-based lessons, daily practice, and teacher-led video learning into one clear experience. It is designed to help learners move from a broad syllabus to a consistent, organized study routine.
 
-> **Prototype status:** this version runs locally in one browser. The teacher/student selector is a demo shortcut, not secure authentication. Lesson details and video files stay in the browser where they were added; students on other devices cannot access them yet. Do not use real student records or private college videos in this prototype.
+## Learning experience
 
-## Highlights
+- **Explore by subject** — find lessons across Mathematics, Reasoning, and Verbal Ability.
+- **Follow a daily path** — organize practice around a 60-day challenge.
+- **Learn with video** — instructors can add a lesson title, topic, study day, notes, and video.
+- **Return to the classroom library** — students can revisit lessons from the dashboard or their learning page.
+- **Use it on different screen sizes** — the interface adapts to desktop and mobile layouts.
 
-- Responsive learning dashboard for desktop and mobile screens
-- Topic browsing for Mathematics, Reasoning, and Verbal Ability
-- 60-day challenge view with day-tagged lessons
-- Teacher demo console for adding video lessons and descriptions
-- Student demo view for opening lessons and playing locally saved clips
-- Browser storage using `localStorage` for lesson metadata and IndexedDB for video files
-- Built with plain HTML, CSS, and JavaScript, served by Vite
+## Product preview
+
+The current release demonstrates the student and instructor workflows in a local browser environment. Select a role on the welcome screen to explore each experience. Lesson details and uploaded clips are stored in that browser, making this version suitable for interface review and project demonstrations.
+
+The next product stages include verified accounts, shared classroom data, protected video delivery, and learner progress tracking.
+
+## Technology
+
+- HTML5
+- CSS3
+- JavaScript (ES modules)
+- Vite
+- IndexedDB and Local Storage for local demonstration data
 
 ## Run locally
 
-### Requirements
+### Prerequisites
 
 - Node.js LTS
-- npm (included with Node.js)
+- npm
 
-### Start the development server
+### Start the application
 
-Open this folder in Visual Studio Code. Choose **Terminal → New Terminal**, then run:
-
-```powershell
+```bash
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite, usually `http://localhost:5173/`. Keep the terminal open while using the app.
-
-## Try the classroom flow
-
-1. On the welcome screen, enter a display name and choose **Teacher / Admin**.
-2. Open **Teacher console** and add a small sample video with a title and topic.
-3. Sign out and choose **Student** in the same browser on the same computer.
-4. Open the lesson from the dashboard or **My learning**.
-
-For this browser demo, uploaded video files should be under 60 MB. The app stores them on the current browser profile, not in a cloud service.
+Open the local URL printed by Vite, typically `http://localhost:5173/`.
 
 ## Project structure
 
 ```text
-index.html       Page shell
-src/app.js       Screens, navigation, lesson data, and browser storage
-src/styles.css   Responsive interface styles
+index.html       Application entry page
+src/app.js       Interface, navigation, and lesson workflows
+src/styles.css   Responsive design system and page styles
 ```
 
-## Learning roadmap
+## Explore the workflows
 
-The prototype is intentionally built with browser fundamentals so the interface is easy to study and explain. The next engineering stages are:
+1. Enter a display name and choose a role on the welcome page.
+2. In the instructor experience, open **Teacher console** and add a sample lesson video.
+3. Switch to the student experience in the same browser to find and play the lesson.
 
-1. Replace the demo role switch with real student and teacher authentication.
-2. Move lesson records and progress from browser storage into a shared database.
-3. Store videos privately and grant access only to enrolled classroom members.
-4. Add quizzes, completion tracking, and a teacher content-management view.
-5. Deploy the app and review access rules before using real college content.
+## GitHub summary
 
-## Repository description
-
-Suggested GitHub description: **Responsive GATE aptitude classroom dashboard prototype with topic-based lessons, a 60-day practice path, and teacher-led video uploads.**
+**A responsive GATE aptitude learning dashboard concept for subject-based lessons, daily practice, and instructor-led video learning.**
